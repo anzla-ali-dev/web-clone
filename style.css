@@ -1,0 +1,26 @@
+.navbtn{
+    background-color: #4CAF4F;
+    width: 133.25411987304688;
+    height: 36.48994445800781;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 5.57px;
+    padding-top: 9.74px;
+    padding-right: 22.27px;
+    padding-bottom: 9.74px;
+    padding-left: 22.27px;
+    border-radius: 2.78px;
+    border: none;
+} 
+
+.bgcolor{
+    background-color: #F5F7FA;
+}
+
+.greenclr{
+    color: #4CAF4F;
+}
+
+.garyclr{
+    color:#4D4D4D;
+}
